@@ -1,7 +1,6 @@
 <h1 align="center">Hi 👋, I'm Md Tahmid Ferdous</h1>
 <h3 align="center">I'm an undergraduate student at Brac University. Learning Full Stack Web development, AI/ML.</h3>
 
-<h3 align="left">Connect with me:</h3>
 <p align="left">
 </p>
 
